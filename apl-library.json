@@ -1,0 +1,20 @@
+{
+  "name": "volcenginesdk_llmshield",
+  "package": "volcenginesdk-llmshield",
+  "version": "1.0.0",
+  "title": "مكتبة volcenginesdk_llmshield — مكتبة volcenginesdkllmshield للغة APL للغة APL",
+  "description": "مكتبة volcenginesdkllmshield للغة APL. كلمات عربية للغة APL تلف حزمة volcenginesdkllmshield.",
+  "entry": "volcenginesdk_llmshield_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "volcenginesdk-llmshield"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "volcenginesdk_llmshield"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-volcenginesdk_llmshield"
+}
