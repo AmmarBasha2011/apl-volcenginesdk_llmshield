@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة volcenginesdk_llmshield للغة APL
 
 مكتبة volcenginesdkllmshield للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `volcenginesdkllmshield`.
